@@ -1,0 +1,7 @@
+{
+    "security.workspace.trust.enabled": false,
+    "security.workspace.trust.banner": "never",
+    "security.workspace.trust.startupPrompt": "never",
+    "antigravity.security.workspaceValidation": false,
+    "gemini.security.workspaceValidation": false
+}
